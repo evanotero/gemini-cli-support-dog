@@ -1,0 +1,16 @@
+# In: ~/.gemini/extensions/support-dog/cat.toml
+# Invoked via: /support-dog:cat
+
+description = "Provides a friendly ASCII art cat to cheer you up."
+prompt = """
+Generate a piece of original ASCII art to encourage a developer who is feeling stuck.
+
+## Art Specifications:
+- **Subject:** A single, cute, and detailed "coding support cat." The animal depicted must be a cat and no other animal.
+- **Content:** The scene must include an encouraging or clever quote about programming. The quote should be integrated directly into the art, as if the cat is saying it (e.g., in a speech bubble) or showing it (e.g., on a computer monitor).
+- **Format:** The response must contain ONLY the text-based ASCII art.
+
+## Strict Constraints:
+- Do not include any other words, explanations, or preambles in the response.
+- Do not use any image generation tools. The output must be text characters only.
+"""
